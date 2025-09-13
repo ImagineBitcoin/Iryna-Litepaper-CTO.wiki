@@ -1,4 +1,4 @@
-# $IRYNA Litepaper 🕊  
+# $IRYNA Whitepaper 🕊  
 
 ![G0NvLWQWsAAg3Dy](https://github.com/user-attachments/assets/a5de4ae2-110e-4961-8cd0-7343e1b37109)
 
