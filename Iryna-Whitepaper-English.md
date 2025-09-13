@@ -44,20 +44,28 @@ This model ensures that $IRYNA’s growth is **community-driven** and that fundi
 
 ## 4. Roadmap  
 
+## Project Goals  
+
 ### Short-Term Goals  
 - Donation transparency reports and proof of impact.  
-- Community events like the **Iryna Mural Challenge**.  
+- Community events like the *Iryna Mural Challenge*.  
 - Social media growth campaigns, AMAs, and Twitter Spaces.  
+- Securing listings on major exchanges.  
 
 ### Medium-Term Goals  
 - Partnerships with NGOs, charities, and aligned projects.  
 - Reward systems for active community participation.  
-- Expanding awareness campaigns beyond crypto into mainstream culture.  
+- Expanding awareness campaigns beyond crypto into mainstream culture. 
+- Begin building the concept of the **Iryna Foundation** as the future steward of $IRYNA.  
+  - Outline its structure, governance, and mission.  
+  - Prepare the groundwork for transparent management of fees and long-term funding.   
 
 ### Long-Term Goals  
-- Establishing $IRYNA as a **legacy coin** for justice-driven crypto activism.  
-- Securing listings on major exchanges.  
+- Establishing **$IRYNA** as a legacy coin for justice-driven crypto activism.  
 - Building real-world utilities that extend beyond donations.  
+- Establishing the **Iryna Foundation** to serve as the long-term steward of the initiative.  
+  - The Foundation will hold and manage wallet fees.  
+  - Ensuring funding is secured and directed toward meaningful impact and justice-related initiatives.  
 
 ---
 
