@@ -12,7 +12,7 @@ Unlike traditional memecoins that exist only for speculation, $IRYNA is built on
 - **Community Power** → a strong, global network of holders who amplify awareness.  
 - **Real-World Impact** → donations, murals, and initiatives that extend beyond the blockchain.  
 
-We believe memes are more than entertainment — they can be vehicles for justice, awareness, and lasting change.  
+We believe memes are more than entertainment - they can be vehicles for justice, awareness, and lasting change.  
 
 ---
 
@@ -20,22 +20,25 @@ We believe memes are more than entertainment — they can be vehicles for justic
 
 Most memecoins rise on hype and fade without leaving a mark. $IRYNA changes this by:  
 - Turning fees and community energy into **tangible donations**.  
-- Launching initiatives like the **Iryna Mural Event**, spreading awareness in cities and communities.  
+- Launching & participating in initiatives like the **Iryna Mural Campaign**, spreading awareness in cities and communities.  
 - Building a narrative that combines **crypto culture with activism**.  
 
-Through $IRYNA, every holder contributes to something greater than a chart — they contribute to justice.  
+Through $IRYNA, every holder contributes to something greater than a chart - they contribute to justice & to building real-world impact that lasts beyond crypto.
 
 ---
 
 ## 3. Tokenomics  
 
-- **Total Supply**: [Insert total supply]  
-- **Transaction Fees**:  
-  - X% → Donations (GoFundMe, direct aid, social impact projects)  
-  - X% → Buybacks (strengthening liquidity and token health)  
-  - X% → Development & Operations (ensuring sustainability)  
+$IRYNA is built to prioritize transparency and community impact.  
 
-Funds are allocated transparently, with regular updates shared publicly.  
+- **Total Supply**: 1,000,000,000 $IRYNA
+- **Team Holdings**: The team holds only a very small amount of tokens. There is no large allocation reserved for insiders.  
+- **Funding Model**: The project is primarily supported through **creator rewards** (such as platform fees).  
+  - These rewards are directed towards donations (e.g., Iryna’s GoFundMe and other causes).  
+  - A portion is used for project growth, marketing, and community initiatives.  
+  - Buybacks may also be conducted to support the health and stability of the token.  
+
+This model ensures that $IRYNA’s growth is **community-driven** and that funding flows back into **real-world impact** instead of enriching a dev wallet.   
 
 ---
 
@@ -81,15 +84,16 @@ The $IRYNA community is the backbone of the project.
 - Transparency is maintained with pinned updates and receipts.  
 - Events (Spaces, challenges, contests) ensure ongoing engagement.  
 
-This is not just a coin — it is a cause powered by its people.  
+This is not just a coin - it is a cause powered by its people.  
 
 ---
 
 ## 7. Security, Audit & Compliance  
 
-- Smart contract deployed on Solana blockchain.  
-- Security checks and best practices followed to protect holders.  
-- Transparent tracking of fees and donations to avoid misuse.  
+- $IRYNA was launched via **Pump.fun**, meaning the smart contract is already deployed and standardized on the Solana blockchain.  
+- The Pump.fun framework follows Solana’s security practices, which reduces risks associated with custom contract errors.  
+- Fees and donations are transparently tracked and regularly updated for the community to ensure funds are never misused.  
+- While no external audit has been conducted yet, the use of Pump.fun provides a baseline of security and reliability.  
 
 We are committed to ensuring the safety and legitimacy of $IRYNA.  
 
@@ -106,9 +110,10 @@ Each mural represents unity, remembrance, and justice — transforming public sp
 
 ## 9. Closing Statement  
 
-$IRYNA is more than a memecoin — it is a **community, a cause, and a voice** for justice.  
+$IRYNA is more than a memecoin - it is a **community, a cause, and a voice** for justice.  
 
 Every donation, every mural, and every holder adds strength to the message: **Justice for Iryna.**  
 
 JFI 🕊  
-![alt](url)
+CTO X/Twitter community: https://x.com/i/communities/1964687570727788940
+
