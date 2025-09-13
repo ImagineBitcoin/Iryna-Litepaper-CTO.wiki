@@ -88,11 +88,13 @@ This is not just a coin - it is a cause powered by its people.
 
 ---
 
-## 7. Security, Audit & Compliance  
+## 7. Security, Audit & Compliance
 
-- Smart contract deployed on Solana blockchain.  
-- Security checks and best practices followed to protect holders.  
-- Transparent tracking of fees and donations to avoid misuse.  
+- $IRYNA was launched via **Pump.fun**, meaning the smart contract is already deployed and standardized on the Solana blockchain.  
+- The Pump.fun framework follows Solana’s security practices, which reduces risks associated with custom contract errors.  
+- Fees and donations are transparently tracked and regularly updated for the community to ensure funds are never misused.  
+- While no external audit has been conducted yet, the use of Pump.fun provides a baseline of security and reliability.  
+
 
 We are committed to ensuring the safety and legitimacy of $IRYNA.  
 
