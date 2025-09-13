@@ -63,10 +63,8 @@ This model ensures that $IRYNA’s growth is **community-driven** and that fundi
 ### Long-Term Goals  
 - Establishing **$IRYNA** as a legacy coin for justice-driven crypto activism.  
 - Building real-world utilities that extend beyond donations.  
-- Establishing the **Iryna Foundation** to serve as the long-term steward of the initiative.  
-  - The Foundation will hold and manage wallet fees.  
-  - Ensuring funding is secured and directed toward meaningful impact and justice-related initiatives.  
-
+- Establishing the **Iryna Foundation** to serve as the long-term steward of the initiative backed by **the $IRYNA Token**. 
+  
 ---
 
 ## 5. Real-World Impact  
